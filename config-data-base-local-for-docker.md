@@ -16,4 +16,8 @@ At the server console, allow remote access to the database server using the MySQ
 
 `grant all privileges on *.* to 'root'@'%' identified by 'PASSWORD' with grant option`
 
+When prompted for a password, enter the default password bitnami. In case you have changed the default password, enter the new password.
+
+Restart the server
+
 `sudo /opt/bitnami/ctlscript.sh restart mysql`
